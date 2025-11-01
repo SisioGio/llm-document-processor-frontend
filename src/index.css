@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.react-pdf__Page__textContent, 
+.react-pdf__Page__annotations {
+  display: none;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+   -webkit-transition-delay: 9999s;
+   transition-delay: 9999s;
+}input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+   -webkit-transition-delay: 9999s;
+   transition-delay: 9999s;
+}
+
+.custom-gradient-nav {
+  background: linear-gradient(to right, rgba(37, 99, 235, 0.3), rgba(128, 90, 213, 0.6), rgb(157 54 163 / 70%));
+;
+}
+
+/* Optional: Hide scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
